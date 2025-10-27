@@ -24,7 +24,7 @@ export default function App() {
         })
     }, [])
 
-    const handleSaveConfig = (config) => {
+    const handleSaveConfig = (config: any) => {
         console.log('config', config)
         bitable.saveConfigAndGoNext(config)
     }
